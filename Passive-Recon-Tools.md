@@ -40,3 +40,5 @@ Metagoofil can be frustrating to use. It has reached its EOL, and the updated ve
 - _-e_: delay time in seconds
 - _-o_: output directory
 - _-f_: (**old**) output file (**current**) output source htmls from search in .txt
+
+Also, the delay may need to increase since the IP can be blocked if pinging a website too many times at once. If that happens, just use a VPN. 
