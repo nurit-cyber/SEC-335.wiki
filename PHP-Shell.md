@@ -14,7 +14,7 @@
 
 # Decoding
 
-\- base64_encode() - Encodes data with MIME base64 encoding  
-\- gzdeflate() - Compresses a string using DEFLATE data format  
-\- gzinflate() decompresses it  
-\- str_rot13() - Shifts every letter of a given string 13 places in the alphabet  
+\- **base64_encode()**: Encodes data with MIME base64 encoding  
+\- **gzdeflate()**: Compresses a string using DEFLATE data format  
+\- **gzinflate()**: decompresses it  
+\- **str_rot13()**: Shifts every letter of a given string 13 places in the alphabet  
