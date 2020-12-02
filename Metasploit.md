@@ -1,8 +1,10 @@
 # Start
 
-   sudo service postgresql start  
-   sudo msfdb init  
-   sudo msfconsole  
+
+    sudo service postgresql start  
+    sudo msfdb init  
+    sudo msfconsole  
+
 
 # Workspace
    
